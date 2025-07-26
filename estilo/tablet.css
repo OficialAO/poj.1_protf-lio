@@ -1,0 +1,304 @@
+@charset "UTF-8";
+
+
+
+    header{
+    background-color: var(--cor4);
+    font-family: var(--letra1);
+    padding: 8px;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.637);
+    
+     
+}
+
+header>h1{
+    text-align: center;
+    color: var(--cor2);
+    text-shadow: 1px 1px 1px var(--cor1);
+    font-size: 35px;
+    margin-top: 10px;
+    width: 95vw;
+}
+header>p{
+    text-align: center;
+    color: var(--cor2);
+    font-size: 20px;
+    margin-top: 12px;
+    margin-bottom: 10px;
+    width: 95vw;
+    
+}
+
+header>nav>ul{
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: stretch;
+    justify-content: space-around;
+    
+}
+
+header>nav>ul>li{
+    list-style: none;
+    padding: 2px;
+    text-align: center;
+    width: 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-right: 2px;
+    margin-left: -81px ;
+       
+    
+    
+}
+
+header>nav>ul>li>a{
+    text-decoration: none;
+    color: var(--cor2);
+    background-color: var(--cor4);
+    min-width:86px;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.705);
+    font-size: 17px;
+    padding-top: 12px;
+    padding-left: 3px;
+    padding-right: 1px;
+    border-radius: 8px 0px;
+    box-shadow: -2px 1px 0px 1px var(--cor2);
+    text-align: start; 
+    min-height: 51px;
+
+    
+}
+
+header>nav>ul>li>a#menor{
+    height: 1px;
+}
+header>nav>ul>li>a:hover{
+    color: var(--cor4);
+    background-color: var(--cor2);
+    border-radius: 8px 1px 1px 8px;
+    transition: 0.5s;
+    text-align: start;  
+    box-shadow: -4px 4px 0px 1px  var(--cor1);
+    padding: 10px;
+    
+
+}
+
+#biografi{
+    display: flex;
+    flex-flow: row nowrap;
+    margin-bottom: 10px;
+    
+}
+
+#foto_de_perfil{
+    align-self: flex-start;
+    border-radius: 45px 2px 45px 2px;
+    margin: 2px 2px 49px 9px;
+    min-width: 100px;
+    max-width: 200px;
+    min-height: 100px;
+    max-height: 200px;
+    box-shadow: -2px 1px 14px var(--cor1);
+    flex-grow: 0;
+    flex-shrink: 0;
+    display: block;
+    
+}
+#parágrafo_da_biografia{
+    font-size: 14px;
+    font-family: var(--letra2);
+    font-weight: 550;   
+   
+    margin-bottom: 1px;
+    
+    flex-grow: 0;
+    flex-shrink: 1;
+
+    line-height: 18px;
+    display: inline-block;
+    
+}
+
+#grade_de_Projetos{
+  
+    padding: 6px 1px -10px 1px;
+
+
+}
+
+#pro1{
+    
+    
+    min-width: 150px;
+    max-width: 200px;
+    min-height: 240px;
+    max-height: 260px;
+    border-radius: 12px;
+    box-shadow: 1px 1px 1px black;
+  
+}
+
+#pro2{
+    
+   
+    min-width: 150px;
+    max-width: 200px;
+    min-height: 240px;
+    max-height: 260px;
+    border-radius: 12px;
+    box-shadow: 1px 1px 1px black;
+   
+    
+}
+
+#pro3{
+    
+    
+    min-width: 150px;
+    max-width: 200px;
+    min-height: 240px;
+    max-height: 260px;
+    border-radius: 12px;
+    box-shadow: 1px 1px 1px black;
+       
+}
+
+
+form{
+    padding: 10px 10px 26px 23px;
+    
+    
+}
+
+input[type=text]{
+  
+    width: 270px;
+    height: 46px;
+   
+}
+
+input[type=email]{
+    width: 270px;
+    height: 46px;
+    
+}
+
+textarea{
+     width: 280px;
+    height: 180px;
+
+}
+
+
+#place1,#place2,#place3{
+
+    margin-top: 16px;
+    margin-bottom: 20px;
+    
+    
+}
+#place1{
+margin-left: 4px;
+
+
+
+}
+#place2{
+margin-left: 8px;
+
+
+}
+
+#place3{
+margin-left: 180px;
+margin-top: 45px;
+margin-bottom: 150px;
+
+
+}
+
+
+#botões{
+
+    text-align: center;
+    margin-left: 35px;
+    margin-top: -140px;
+    
+    
+}
+
+input[type="submit"]{
+    
+    margin-right: 30px;
+
+    
+}
+
+input[type="reset"]{
+     
+    margin-left: 30px;
+
+    
+}
+
+footer>ul#titulo_do_rodapé{
+
+    list-style: none;
+    display: flex;
+    flex-flow: row  nowrap;
+    width: 20px;
+    margin-left: 22px;
+    justify-content: space-around;
+    padding-top: 8px;
+    padding-bottom: 20px;
+   
+
+    
+}
+
+footer>ul#titulo_do_rodapé>li{
+
+  
+    margin:6px;
+    
+}
+
+footer>ul#titulo_do_rodapé>li>a{
+
+    text-decoration: none;
+    color: var(--cor2);
+    background-color: var(--cor4);
+    min-width:80px;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.705);
+    font-size: 17px;
+    padding-top: 12px;
+    padding-left: 3px;
+    padding-right: 1px;
+    border-radius: 8px 0px;
+    box-shadow: -2px 1px 0px 1px var(--cor2);
+    text-align: start; 
+    min-height: 44px;
+    margin-right: 20px;
+    margin-left: 0px;
+    margin-bottom: 18px;
+     
+
+    
+}
+
+
+footer>ul#titulo_do_rodapé>li>a:hover{
+
+  color: var(--cor4);
+    background-color: var(--cor2);
+    border-radius: 8px 1px 1px 8px;
+    transition: 0.5s;
+    box-shadow: -4px 4px 0px 1px  var(--cor1);
+    padding:10px;
+    font-size: 16px;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.603);
+    
+}
+
+

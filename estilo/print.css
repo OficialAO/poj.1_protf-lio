@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+nav{
+    display: none;
+}
+
+p{
+    display: none;
+}
+
+#PROJETOS{
+    display: none;
+}
+#CONTACTAR{
+    display: none;
+}
+#foto_de_perfil{
+    display: none;
+}
+#parágrafo_da_biografia{
+    margin-top: 45px;
+    line-height: 25px;
+}
+.titulos{
+    display: none;
+}
+
+ footer#REDES_SOCIAIS>h2{
+
+    display: none;
+ } 
+
+ #titulo_do_rodapé>li{
+
+    display: none;
+ }
+
+ #parágrafo_da_biografia::after{
+    display: block;
+    content: "(+244) 946 013 334";
+}
+
